@@ -166,7 +166,7 @@ def generate_marketing_content(product_data):
             CRITICAL FORMATTING RULE: You MUST divide your response into exactly TWO parts, separated by the exact string: ===SPLIT===
             
             Part 1 (Above the delimiter - Marketing Strategy for {name}): Output ONLY the following 5 sections using '### ' for headings:
-            ### 🚀 Product Positioning & Difference
+            ###  Product Positioning & Difference
             [Write a strong paragraph on how {name} positions itself differently and why it is the better choice compared to {comp_name}. Highlight our keywords.]
             
             ### 📱 Instagram Post
@@ -186,7 +186,7 @@ def generate_marketing_content(product_data):
             ===SPLIT===
             
             Part 2 (Below the delimiter - Marketing Strategy for {comp_name}): Output ONLY the following 5 sections using '### ' for headings:
-            ### 🚀 Product Positioning & Difference
+            ###  Product Positioning & Difference
             [Write a strong paragraph on how {comp_name} positions itself differently and why it is the better choice compared to {name}. Highlight their keywords.]
             
             ### 📱 Instagram Post
