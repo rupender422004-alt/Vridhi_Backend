@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pymongo
+requests
+beautifulsoup4
+python-dotenv
+google-genai
+textblob
+groq
